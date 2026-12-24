@@ -4,6 +4,8 @@
 
 # Run and deploy your AI Studio app
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://gist.github.com/DissidentAI/13586888094ffe224583055533c2e876)
+
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/drive/1Vb1uGL_8UDlTtbMtFxlB3OLQcuceGfC8
